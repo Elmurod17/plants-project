@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="./contact.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">🌿 Plants</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="plants.html">Plants</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </header>
+
+    <section class="contact">
+      <h2>Get in Touch 🌿</h2>
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <a href="./index.html" class="back">⬅ Back Home</a>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 Green Bloom. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
